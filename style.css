@@ -24,9 +24,7 @@ body {
     margin: 0;
     padding: 28px 16px;
     background-color: #edf0e7;
-    background-image:
-        radial-gradient(#d2dac7 0.75px, transparent 0.75px),
-        linear-gradient(135deg, #f4f1e5, #d9a6af);
+    background-image: url("assets/squared-watercolor-paper.jpg");
     background-size: 12px 12px, auto;
     color: var(--ink);
     font-family: "Trebuchet MS", Arial, sans-serif;
