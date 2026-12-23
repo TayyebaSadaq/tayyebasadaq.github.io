@@ -4,129 +4,130 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tayyeba</title>
-    <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico">
+    <meta name="description"
+        content="Tayyeba's personal corner of the internet: technology, sustainability, projects and life lately." />
+    <title>Tayyeba's corner of the web</title>
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="main-container">
-        <header>
-            <nav>
-                <ul>
-                    <li><a href="https://github.com/TayyebaSadaq">Github</a></li>
-                    <li><a href="https://substack.com/@codedbytea">Substack</a></li>
-                    <li><a href="https://instagram.com/codedbytea">Instagram</a></li>
-                    <li><a href="https://youtube.com/@codedbytea">Youtube</a></li>
-                    <li><a href="https://www.linkedin.com/in/tayyeba-sadaq/">LinkedIn</a></li>
-                </ul>
-            </nav>
+    <div class="site-shell">
+        <header class="masthead">
+            <img class="welcome-image" src="assets/fun/welcome.png" alt="Welcome">
+            <p class="masthead-subtitle">my little internet corner</p>
         </header>
 
-        <main>
-            <div class="sidebar">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="education.html">Education</a>
+            <a href="experience.html">Experience</a>
+            <a href="now.html">Now</a>
+        </nav>
 
-                <!-- about section -->
-                <div class="box-border">
-                    <img src="/assets/images/pfp.jpeg" alt="" class="avatar" />
-                    <h2>About</h2>
-                    <hr class="line-dashed" />
-                    <p>
-                        <em>A girl interested in tech and sustainability. Good for people and the planet ♥</em>
-                    </p>
-                    <div class="blinkies" aria-label="Personal blinkies">
-                        <img src="/assets/fun/crafts.gif" alt="I love computer crafts">
-                        <img src="/assets/fun/book.gif" alt="book collector">                        
-                        <img src="/assets/fun/layoutoften.gif" alt="I change my layout often">
-                        <img src="/assets/fun/catlove.gif" alt="I love cats">
+        <main class="three-column-layout">
+            <aside class="sidebar sidebar-left">
+                <section class="panel profile-panel">
+                    <h2 class="panel-title">A little about me</h2>
+                    <img src="assets/images/pfp.jpeg" alt="Tayyeba's illustrated profile picture" class="avatar">
+                    <p class="profile-intro"><em>Tech, sustainability, and making things that are good for people and
+                            the planet ♥</em></p>
+                    <div class="blinkies" aria-label="Things I love">
+                        <img src="assets/fun/crafts.gif" alt="I love computer crafts">
+                        <img src="assets/fun/book.gif" alt="Book collector">
+                        <img src="assets/fun/layoutoften.gif" alt="I change my layout often">
+                        <img src="assets/fun/catlove.gif" alt="I love cats">
                     </div>
-                </div>
+                </section>
 
-                <!-- currently section-->
-                <div class="box-border">
-                    <h2>Currently</h2>
-                    <hr class="line-dashed" />
-                    <ul class="sidebar-list">
-                        <li>
-                            <img src="/assets/icons/paw5.gif" alt="" /> Data & Automation analyst
-                        </li>
-                        <hr class="line-dashed" />
-                        <li>
-                            <img src="/assets/icons/paw5.gif" alt="" /> Studying Cyber
-                        </li>
-                        <hr class="line-dashed" />
-                        <li><img src="/assets/icons/paw5.gif" alt="" /> Learning ML</li>
+                <section class="panel">
+                    <h2 class="panel-title">Find me online</h2>
+                    <ul class="social-links">
+                        <li><a href="https://github.com/TayyebaSadaq"><img src="assets/icons/icons8-github-96.png"
+                                    alt=""> GitHub</a></li>
+                        <li><a href="https://substack.com/@codedbytea"><img src="assets/icons/icons8-substack-96.png"
+                                    alt=""> Substack</a></li>
+                        <li><a href="https://instagram.com/codedbytea"><img src="assets/icons/icons8-instagram-96.png"
+                                    alt=""> Instagram</a></li>
+                        <li><a href="https://youtube.com/@codedbytea"><img src="assets/icons/icons8-youtube-96.png"
+                                    alt=""> YouTube</a></li>
+                        <li><a href="https://www.linkedin.com/in/tayyeba-sadaq/"><img
+                                    src="assets/icons/icons8-linkedin-96.png" alt=""> LinkedIn</a></li>
                     </ul>
-                </div>
+                </section>
+            </aside>
 
-                <!-- site welcome-->
-            </div>
-            <div class="main-content">
-                <div class="box-border">
-                    <img src="assets/fun/welcome.png" alt="">
-                </div>
-
-                <div class="box-border">
-                    <h2>A bit about me</h2>
-                    <hr class="line-dashed" />
-                    <p>
-                        I'm Tayyeba. A girl interested in tech in a way that benefits the people. I
-                        find myself jumping between topics and constantly learning. I graduated with a
-                        <strong>BSc in
-                            Computer Science</strong> (with a first class hons) and then landed my first role as a
-                        <strong>Reporting Analyst</strong>. I've since started working towards a Masters in
-                        <strong>cyber</strong> whilst slowly reviving my love of coding small projects.
+            <section class="main-content" aria-label="Introduction">
+                <section class="panel welcome-panel">
+                    <img class="lace-divider" src="assets/fun/banner.png" alt="">
+                    <p class="eyebrow">WELCOME TO MY WEBSITE!</p>
+                    <h1>Hi, I'm Tayyeba <span aria-hidden="true">✿</span></h1>
+                    <p>I'm a curious person who loves exploring how technology can make life better. This is my space to
+                        share what I'm learning, what I'm making, and what life looks like along the way.</p>
+                    <p class="link-row">
+                        <a class="text-link" href="now.html">What I'm up to now →</a>
+                        <a class="text-link" href="projects.html">Browse my projects →</a>
                     </p>
-                </div>
-                <div class="box-border">
-                    <h2>Outside of tech</h2>
-                    <hr class="line-dashed" />
-                    <p>
-                        Outside of tech I have a <strong> small blog </strong> on substack that I write in at least
-                        every week
-                        that I write on all sorts of topics. I'm also a big <strong>gamer</strong> (especially solo and
-                        RPGs),
-                        I used to be a <strong>big reader</strong> as well but life got busy and priorities shifted, but
-                        I'm working slowly to get
-                        back into that habit (reading at least once a month)
+                </section>
+
+                <section class="panel">
+                    <h2 class="panel-title">A bit about me</h2>
+                    <p>I graduated with a <strong>BSc in Computer Science (first-class honours)</strong> and started my
+                        career as a Reporting Analyst. I'm now a Data and Automation Analyst while working towards a
+                        Master's in Cyber Security which takes my time at the moment from working on anything else.</p>
+                </section>
+
+                <section class="panel">
+                    <h2 class="panel-title">Away from the keyboard...kinda</h2>
+                    <p>I'm a crafty person, you can find me painting, crocheting or just doodling here and there. I have
+                        a massive love and respect for the arts spaces in all forms with my favourite consumption method
+                        being video games. With their artistry and musical directions making worlds feel alive (i'd love
+                        to get to make my own one day).
+                        <br><br>
+                        I've gotten into writing a small personal blog on <a href="https://substack.com/@codedbytea"
+                            class="inline-link">Substack</a> mostly about my opinions on things i've seen or done, from
+                        tech to games and movies/shows. 
+                        <br><br>
+                        I also have a cat called Duke and a general fondness for animals
+                        of all kinds and a love of nature and the environment. I try to work on sustainability both in
+                        my personal life and in my work and I aim to make things that are good for people and the
+                        planet.
                     </p>
+                </section>
+            </section>
 
-                </div>
-            </div>
-
-            <div class="right-sidebar">
-                <div class="box-border">
-                    <div class="projects-list">
-                        <h2>Projects</h2>
-                        <hr class="line-dashed" />
-                        <ul>
-                            <li>
-                                <strong>Diabetes prediction with ML/XAI:</strong>
-                                <a href="https://github.com/TayyebaSadaq/Diabetes-risk-with-ML-and-XAI">
-                                    repository
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="box-border">
-                    <h2>Experience</h2>
-                    <hr class="line-dashed" />
-                    <ul class="experience-list">
-                        <li><strong>2026:</strong> Data and Automation analyst at HSS Proservice</li>
-                        <li><strong>2025-26:</strong> Reporting Analyst at HSS Proservice</li>
-                        <li><strong>2025:</strong> Mental health research intern at Project: Lean on Me</li>
-                        <li><strong>2025:</strong> SAP and SWD Intern at Honda Atlas Cars Pakistan</li>
+            <aside class="sidebar sidebar-right">
+                <section class="panel">
+                    <h2 class="panel-title">Currently</h2>
+                    <ul class="now-list">
+                        <li>Data &amp; Automation Analyst</li>
+                        <li>Studying Cyber Security</li>
+                        <li>Learning about machine learning</li>
                     </ul>
-                </div>
-            </div>
+                    <a class="text-link" href="now.html">More about right now →</a>
+                </section>
+
+                <section class="panel">
+                    <h2 class="panel-title">Featured project</h2>
+                    <p><strong>Diabetes risk prediction with ML/XAI</strong></p>
+                    <p>A project exploring machine learning and explainable AI.</p>
+                    <a class="text-link" href="https://github.com/TayyebaSadaq/Diabetes-risk-with-ML-and-XAI">View the
+                        repository →</a>
+                </section>
+
+                <section class="panel mini-note">
+                    <img src="assets/fun/sparkle.gif" alt="" class="sparkle">
+                    <p>Thanks for stopping by!</p>
+                    <img src="assets/fun/cat-typing.gif" alt="A cat typing on a computer" class="typing-cat">
+                </section>
+            </aside>
         </main>
 
-        <footer>
-            <p>coded by me (˵◝ ⩊ ◜˵マ</p>
+        <footer class="site-footer">
+            <p>made with love by me (˵◝ ⩊ ◜˵マ</p>
         </footer>
     </div>
 </body>
-<script src="script.js"></script>
 
 </html>
